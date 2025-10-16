@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Live AR Filters</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Live AR Filters </h1>
+
+  <select id="filterSelect">
+    <option value="">-- Select a Filter --</option>
+    <option value="sunglasses">Sunglasses</option>
+    <option value="hat">Hat</option>
+    <option value="moustache">Moustache</option>
+    <option value="beard">Beard</option>
+    <option value="eyeliner">Eyeliner</option>
+    <option value="makeup">Makeup Blush</option>
+  </select>
+
+  <video id="video" autoplay muted playsinline></video>
+  <canvas id="overlay" width="640" height="480"></canvas>
+
+  <script src="face-api.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

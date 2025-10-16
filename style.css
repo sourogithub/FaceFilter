@@ -1,0 +1,26 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+#filterSelect {
+  font-size: 16px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+video {
+  display: none; /* Hide the video element */
+}
+
+canvas {
+  border: 2px solid white;
+  border-radius: 10px;
+}

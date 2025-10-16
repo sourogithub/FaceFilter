@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Camera Test</h2>
+  <video autoplay playsinline id="video" width="640" height="480"></video>
+
+  <script>
+    const video = document.getElementById('video');
+    navigator.mediaDevices.getUserMedia({ video: true })
+      .then(stream => {
+        video.srcObject = stream;
+      })
+      .catch(err => {
+        console.error('Camera error:', err);
+        alert('Error: ' + err.name + ' - ' + err.message);
+      });
+  </script>
+</body>
+</html>
